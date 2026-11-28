@@ -1,0 +1,21 @@
+[
+  {
+    "id": "sharpen-it",
+    "name": "Sharpen It!",
+    "status": "soon",
+    "icon": "assets/img/sharpen-it/icon.png",
+    "emoji": "✏️",
+    "tagline": {
+      "en": "Slide colored pencils out of the pencil case and into the sharpener of their color. A cozy puzzle game with hundreds of levels.",
+      "fr": "Fais glisser les crayons de couleur hors de la trousse jusqu'au taille-crayon de leur couleur. Un jeu de réflexion avec des centaines de niveaux."
+    },
+    "platforms": "iPhone",
+    "appStore": "",
+    "support": "sharpen-it/support/",
+    "privacy": "sharpen-it/privacy/",
+    "screenshots": {
+      "en": ["assets/img/sharpen-it/shot_en_1_sharpen.jpg", "assets/img/sharpen-it/shot_en_3_boss.jpg", "assets/img/sharpen-it/shot_en_6_scenes.jpg"],
+      "fr": ["assets/img/sharpen-it/shot_fr_1_sharpen.jpg", "assets/img/sharpen-it/shot_fr_3_boss.jpg", "assets/img/sharpen-it/shot_fr_6_scenes.jpg"]
+    }
+  }
+]

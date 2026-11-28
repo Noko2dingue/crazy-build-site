@@ -1,0 +1,164 @@
+@font-face {
+  font-family: "Titan One";
+  src: url("../fonts/TitanOne-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --royal: #2e6bff;
+  --royal-dark: #1c3fc9;
+  --navy: #14237a;
+  --night: #0b1440;
+  --gold: #ffd23a;
+  --orange: #ff9f1a;
+  --green: #5bd23a;
+  --green-dark: #2fa51f;
+  --red: #ff3b3b;
+  --cream: #fff4dd;
+  --ink: #1d2340;
+  --muted: #5b6386;
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--royal) 0, var(--royal-dark) 420px, #eef2ff 420px);
+  min-height: 100vh;
+}
+
+a { color: var(--royal-dark); }
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 18px 0;
+}
+.brand {
+  display: flex; align-items: center; gap: 10px;
+  font-family: "Titan One", sans-serif; font-size: 24px; color: #fff;
+  text-decoration: none; letter-spacing: .5px;
+  text-shadow: 0 3px 0 var(--navy);
+}
+.brand .logo {
+  width: 40px; height: 40px; border-radius: 12px;
+  background: linear-gradient(180deg, var(--gold), var(--orange));
+  border: 3px solid var(--navy); box-shadow: 0 3px 0 var(--navy);
+  display: grid; place-items: center; font-size: 22px; text-shadow: none;
+}
+.lang {
+  display: flex; gap: 4px; background: rgba(11, 20, 64, .35);
+  border-radius: 999px; padding: 4px;
+}
+.lang a {
+  color: #fff; text-decoration: none; font-weight: 700; font-size: 14px;
+  padding: 6px 12px; border-radius: 999px;
+}
+.lang a[aria-current="true"] { background: #fff; color: var(--royal-dark); }
+
+/* Hero */
+.hero { color: #fff; padding: 24px 0 40px; text-align: center; }
+.hero h1, .page-head h1 {
+  font-family: "Titan One", sans-serif; font-weight: 400;
+  font-size: clamp(34px, 8vw, 56px); line-height: 1.1; margin: 0 0 12px;
+  text-shadow: 0 4px 0 var(--navy);
+}
+.hero p { font-size: 19px; max-width: 560px; margin: 0 auto; opacity: .95; }
+
+/* Section titles */
+.section-title {
+  font-family: "Titan One", sans-serif; font-weight: 400; font-size: 28px;
+  color: var(--navy); margin: 36px 0 16px;
+}
+
+/* App cards */
+.apps { display: grid; gap: 20px; }
+.app-card {
+  background: #fff; border-radius: var(--radius);
+  border: 3px solid var(--navy); box-shadow: 0 6px 0 var(--navy), 0 14px 30px rgba(11, 20, 64, .18);
+  padding: 20px; display: grid; gap: 18px;
+  grid-template-columns: 112px 1fr;
+}
+.app-card .icon {
+  width: 112px; height: 112px; border-radius: 26px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .2); object-fit: cover; background: #ddd;
+}
+.app-card .icon.placeholder {
+  display: grid; place-items: center; font-size: 46px;
+  background: linear-gradient(180deg, #c7d3ff, #9fb1f5);
+}
+.app-card h3 {
+  font-family: "Titan One", sans-serif; font-weight: 400; font-size: 26px;
+  margin: 0; color: var(--navy); line-height: 1.2;
+}
+.app-card .tagline { margin: 4px 0 10px; color: var(--muted); }
+.badge {
+  display: inline-block; font-weight: 800; font-size: 13px; letter-spacing: .3px;
+  padding: 3px 10px; border-radius: 999px; color: #fff; background: var(--green-dark);
+}
+.badge.soon { background: var(--orange); }
+.badge.dev { background: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 800; font-size: 15px;
+  color: #fff; padding: 10px 18px; border-radius: 999px;
+  background: linear-gradient(180deg, var(--royal), var(--royal-dark));
+  border: 2px solid var(--navy); box-shadow: 0 4px 0 var(--navy);
+}
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--navy); }
+.btn.green { background: linear-gradient(180deg, var(--green), var(--green-dark)); border-color: #1d6b12; box-shadow: 0 4px 0 #1d6b12; }
+.btn.gold { color: var(--navy); background: linear-gradient(180deg, var(--gold), var(--orange)); border-color: #b5650a; box-shadow: 0 4px 0 #b5650a; }
+.shots { grid-column: 1 / -1; display: flex; gap: 12px; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
+.shots img { height: 300px; border-radius: 16px; scroll-snap-align: start; border: 2px solid #dfe5ff; }
+
+/* Mascots strip */
+.mascots { display: flex; justify-content: center; gap: 16px; margin-top: 28px; }
+.mascots img {
+  width: 140px; height: 140px; object-fit: cover; border-radius: 50%;
+  border: 4px solid #fff; box-shadow: 0 6px 0 var(--navy);
+}
+
+/* Document pages */
+.page-head { color: #fff; text-align: center; padding: 16px 0 36px; }
+.page-head .app-line { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 8px; }
+.page-head .app-line img { width: 40px; height: 40px; border-radius: 10px; }
+.doc {
+  background: #fff; border-radius: var(--radius); border: 3px solid var(--navy);
+  box-shadow: 0 6px 0 var(--navy); padding: 28px 24px; margin-bottom: 40px;
+}
+.doc h2 { font-family: "Titan One", sans-serif; font-weight: 400; color: var(--navy); font-size: 22px; margin: 28px 0 8px; }
+.doc h2:first-child { margin-top: 0; }
+.doc ul { padding-left: 22px; }
+.doc .meta { color: var(--muted); font-size: 15px; }
+.contact-box {
+  background: var(--cream); border: 2px solid #f1d9a8; border-radius: 18px;
+  padding: 18px; text-align: center; margin: 8px 0 8px;
+}
+.contact-box .mail { font-weight: 800; font-size: 19px; word-break: break-all; }
+details { border-bottom: 1px solid #e5e9fb; padding: 12px 0; }
+details summary { cursor: pointer; font-weight: 800; color: var(--navy); list-style-position: outside; }
+details p { margin: 8px 0 0; }
+
+/* Footer */
+footer { color: var(--muted); font-size: 14px; text-align: center; padding: 24px 0 40px; }
+footer a { color: var(--muted); }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .app-card { grid-template-columns: 76px 1fr; padding: 16px; gap: 14px; }
+  .app-card .icon { width: 76px; height: 76px; border-radius: 18px; }
+  .app-card h3 { font-size: 22px; }
+  .shots img { height: 240px; }
+  .mascots img { width: 110px; height: 110px; }
+  .doc { padding: 22px 18px; }
+  .brand { font-size: 20px; }
+}

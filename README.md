@@ -1,0 +1,28 @@
+# Crazy Build — site du studio
+
+Site statique (HTML/CSS, sans outil de construction), en anglais (racine) et en français (`fr/`).
+
+## Ajouter une app
+
+1. Ajouter une entrée dans `apps.json` (copier celle de Sharpen It!) :
+   - `status` : `live` (disponible), `soon` (bientôt), `dev` (en développement)
+   - `appStore` : lien App Store quand l'app est publiée (sinon `""`)
+   - `icon`, `screenshots` : images dans `assets/img/<id>/` (ou `icon: ""` + `emoji`)
+   - `support`, `privacy` : chemins des pages (laisser `""` s'il n'y en a pas)
+2. Si l'app a ses propres pages : copier `sharpen-it/` et `fr/sharpen-it/` vers `<id>/` et `fr/<id>/`, puis changer les textes.
+3. Mettre aussi à jour la carte « de secours » dans `index.html` et `fr/index.html` (affichée si JavaScript est coupé) — facultatif.
+
+## Pages de Sharpen It!
+
+- Assistance : `sharpen-it/support/` (EN) · `fr/sharpen-it/support/` (FR)
+- Confidentialité : `sharpen-it/privacy/` (EN) · `fr/sharpen-it/privacy/` (FR)
+
+Quand un SDK de pub (AdMob, AppLovin…) sera ajouté au jeu : mettre à jour la section 4 des deux politiques (nommer le partenaire) et la date.
+
+## Voir le site en local
+
+```bash
+cd ~/crazy-build-site && python3 -m http.server 8000
+```
+
+puis ouvrir http://localhost:8000
