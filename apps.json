@@ -5,18 +5,6 @@
     "status": "soon",
     "color": "#2E6BFF",
     "icon": "assets/img/sharpen-it/icon.png",
-    "mascots": [
-      {
-        "src": "assets/img/mascots/pencil_wave.webp",
-        "blink": "assets/img/mascots/pencil_wave_blink.webp",
-        "pos": "top"
-      },
-      {
-        "src": "assets/img/mascots/sharpener.webp",
-        "blink": "assets/img/mascots/sharpener_blink.webp",
-        "pos": "bottom"
-      }
-    ],
     "tagline": {
       "en": "Slide colored pencils out of the pencil case and into the sharpener of their color. Simple to learn, sneaky hard to master.",
       "fr": "Fais glisser les crayons de couleur hors de la trousse jusqu'au taille-crayon de leur couleur. Facile à prendre en main, sournoisement dur à maîtriser."
