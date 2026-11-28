@@ -362,3 +362,4 @@ body.shake { animation: shake .45s cubic-bezier(.36, .07, .19, .97); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 .doc a.btn { color: var(--ink); }
+.sticker.joke { --r: 2deg; background: #fff; font-size: 16px; margin-top: -4px; }
