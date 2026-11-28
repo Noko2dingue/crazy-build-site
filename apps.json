@@ -3,19 +3,32 @@
     "id": "sharpen-it",
     "name": "Sharpen It!",
     "status": "soon",
+    "color": "#2E6BFF",
     "icon": "assets/img/sharpen-it/icon.png",
-    "emoji": "✏️",
+    "mascots": ["assets/img/sharpen-it/mascot.jpg", "assets/img/sharpen-it/sharpener.jpg"],
     "tagline": {
-      "en": "Slide colored pencils out of the pencil case and into the sharpener of their color. A cozy puzzle game with hundreds of levels.",
-      "fr": "Fais glisser les crayons de couleur hors de la trousse jusqu'au taille-crayon de leur couleur. Un jeu de réflexion avec des centaines de niveaux."
+      "en": "Slide colored pencils out of the pencil case and into the sharpener of their color. Simple to learn, sneaky hard to master.",
+      "fr": "Fais glisser les crayons de couleur hors de la trousse jusqu'au taille-crayon de leur couleur. Facile à prendre en main, sournoisement dur à maîtriser."
+    },
+    "facts": {
+      "en": ["300 levels", "12 worlds", "Boss levels", "1 very grumpy sharpener", "Zero account needed"],
+      "fr": ["300 niveaux", "12 mondes", "Niveaux Boss", "1 taille-crayon très grognon", "Aucun compte requis"]
     },
     "platforms": "iPhone",
     "appStore": "",
     "support": "sharpen-it/support/",
     "privacy": "sharpen-it/privacy/",
     "screenshots": {
-      "en": ["assets/img/sharpen-it/shot_en_1_sharpen.jpg", "assets/img/sharpen-it/shot_en_3_boss.jpg", "assets/img/sharpen-it/shot_en_6_scenes.jpg"],
-      "fr": ["assets/img/sharpen-it/shot_fr_1_sharpen.jpg", "assets/img/sharpen-it/shot_fr_3_boss.jpg", "assets/img/sharpen-it/shot_fr_6_scenes.jpg"]
+      "en": ["assets/img/sharpen-it/shot_en_1_sharpen.jpg", "assets/img/sharpen-it/shot_en_2_boosters.jpg", "assets/img/sharpen-it/shot_en_3_boss.jpg", "assets/img/sharpen-it/shot_en_4_obstacles.jpg", "assets/img/sharpen-it/shot_en_5_clock.jpg", "assets/img/sharpen-it/shot_en_6_scenes.jpg"],
+      "fr": ["assets/img/sharpen-it/shot_fr_1_sharpen.jpg", "assets/img/sharpen-it/shot_fr_2_boosters.jpg", "assets/img/sharpen-it/shot_fr_3_boss.jpg", "assets/img/sharpen-it/shot_fr_4_obstacles.jpg", "assets/img/sharpen-it/shot_fr_5_clock.jpg", "assets/img/sharpen-it/shot_fr_6_scenes.jpg"]
+    }
+  },
+  {
+    "id": "next",
+    "status": "secret",
+    "tagline": {
+      "en": "Top secret. We're building it with safety goggles on.",
+      "fr": "Top secret. On le construit avec des lunettes de protection."
     }
   }
 ]

@@ -5,12 +5,15 @@ Site statique (HTML/CSS, sans outil de construction), en anglais (racine) et en 
 ## Ajouter une app
 
 1. Ajouter une entrée dans `apps.json` (copier celle de Sharpen It!) :
-   - `status` : `live` (disponible), `soon` (bientôt), `dev` (en développement)
+   - `status` : `live` (disponible), `soon` (bientôt) → grande carte ; `dev` (à l'atelier) ou `secret` (caisse « ? ») → petite caisse de chantier
+   - `color` : couleur de la grande carte ; `facts` : petites étiquettes ; `mascots` : pastilles rondes
    - `appStore` : lien App Store quand l'app est publiée (sinon `""`)
    - `icon`, `screenshots` : images dans `assets/img/<id>/` (ou `icon: ""` + `emoji`)
    - `support`, `privacy` : chemins des pages (laisser `""` s'il n'y en a pas)
 2. Si l'app a ses propres pages : copier `sharpen-it/` et `fr/sharpen-it/` vers `<id>/` et `fr/<id>/`, puis changer les textes.
-3. Mettre aussi à jour la carte « de secours » dans `index.html` et `fr/index.html` (affichée si JavaScript est coupé) — facultatif.
+3. Facultatif : la carte « de secours » dans `index.html` et `fr/index.html` (affichée si JavaScript est coupé).
+
+Style : `assets/css/style.css` (chantier de jouets : blocs, contours noirs, ombres franches) ; animations et bouton rouge : `assets/js/site.js`.
 
 ## Pages de Sharpen It!
 

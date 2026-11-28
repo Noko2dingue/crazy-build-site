@@ -3,48 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Crazy Build — Mobile games</title>
-  <meta name="description" content="Crazy Build is an independent studio making colorful mobile games, starting with Sharpen It!">
+  <title>Crazy Build — Slightly unhinged games, seriously well made</title>
+  <meta name="description" content="Crazy Build is a tiny independent studio building bright, slightly unhinged mobile games. First up: Sharpen It!">
+  <meta name="theme-color" content="#ffd23a">
+  <meta property="og:title" content="Crazy Build">
+  <meta property="og:description" content="Slightly unhinged games, seriously well made.">
+  <meta property="og:image" content="assets/img/sharpen-it/icon.png">
   <link rel="icon" href="assets/img/sharpen-it/icon.png">
   <link rel="alternate" hreflang="fr" href="fr/">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body data-lang="en" data-root="./">
-  <div class="wrap">
-    <header class="top">
-      <a class="brand" href="./"><span class="logo">🛠️</span>Crazy Build</a>
-      <nav class="lang"><a href="./" aria-current="true">EN</a><a href="fr/">FR</a></nav>
-    </header>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="./"><span class="logo-brick"><i></i><i></i></span>Crazy Build</a>
+      <nav class="nav-links">
+        <a class="link" href="#apps">Games</a>
+        <a class="link" href="#how">Workshop</a>
+        <a class="link" href="#contact">Contact</a>
+        <span class="lang"><a href="./" aria-current="true">EN</a><a href="fr/">FR</a></span>
+      </nav>
+    </div>
+  </header>
 
+  <main>
     <section class="hero">
-      <h1>Crazy Build</h1>
-      <p>An independent studio making bright, playful games for iPhone.</p>
-      <div class="mascots">
-        <img src="assets/img/sharpen-it/mascot.jpg" alt="The red pencil mascot of Sharpen It!">
-        <img src="assets/img/sharpen-it/sharpener.jpg" alt="The grumpy blue sharpener of Sharpen It!">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 aria-label="Crazy Build" style="margin:0">
+            <span class="word" aria-hidden="true">
+              <span class="letter" style="--c:var(--red);--r:-6deg;--d:.05s">C</span>
+              <span class="letter" style="--c:var(--yellow);--r:4deg;--d:.15s">R</span>
+              <span class="letter" style="--c:var(--blue);--r:-3deg;--d:.25s">A</span>
+              <span class="letter" style="--c:var(--green);--r:7deg;--d:.35s">Z</span>
+              <span class="letter" style="--c:var(--pink);--r:-5deg;--d:.45s">Y</span>
+            </span>
+            <span class="word" aria-hidden="true">
+              <span class="letter" style="--c:var(--orange);--r:5deg;--d:.6s">B</span>
+              <span class="letter" style="--c:var(--purple);--r:-4deg;--d:.7s">U</span>
+              <span class="letter" style="--c:var(--sky);--r:3deg;--d:.8s">I</span>
+              <span class="letter" style="--c:var(--yellow);--r:-7deg;--d:.9s">L</span>
+              <span class="letter" style="--c:var(--red);--r:6deg;--d:1s">D</span>
+            </span>
+          </h1>
+          <p class="hero-lead">We build <mark>slightly unhinged</mark> games for iPhone. Silly ideas, very serious craftsmanship.</p>
+          <div class="hero-cta">
+            <a class="btn blue" href="#apps">See our games ↓</a>
+            <a class="btn white" href="#contact">Say hi 👋</a>
+          </div>
+        </div>
+        <div class="bricko-zone">
+          <div class="bubble">Psst… tap the letters!</div>
+          <div class="bricko" aria-hidden="true">
+            <span class="stud"></span><span class="stud"></span>
+            <div class="eyes"><span class="eye"><span class="pupil"></span></span><span class="eye"><span class="pupil"></span></span></div>
+            <div class="mouth"></div>
+          </div>
+          <span class="sticker s1">100% handmade</span>
+          <span class="sticker s2">Made in France</span>
+        </div>
       </div>
     </section>
 
-    <h2 class="section-title">Our apps</h2>
-    <div class="apps" id="app-list">
-      <article class="app-card">
-        <img class="icon" src="assets/img/sharpen-it/icon.png" alt="Sharpen It!">
-        <div>
-          <h3>Sharpen It!</h3>
-          <span class="badge soon">Coming soon</span>
-          <p class="tagline">Slide colored pencils out of the pencil case and into the sharpener of their color.</p>
-          <div class="links">
-            <a class="btn" href="sharpen-it/support/">Support</a>
-            <a class="btn gold" href="sharpen-it/privacy/">Privacy</a>
-          </div>
-        </div>
-      </article>
+    <div class="tapes" aria-hidden="true">
+      <div class="tape t1"><div class="track">
+        <span>SLIGHTLY UNHINGED GAMES</span><span>SERIOUSLY POLISHED</span><span>ZERO ACCOUNTS</span><span>MAXIMUM FUN</span>
+        <span>SLIGHTLY UNHINGED GAMES</span><span>SERIOUSLY POLISHED</span><span>ZERO ACCOUNTS</span><span>MAXIMUM FUN</span>
+      </div></div>
+      <div class="tape t2"><div class="track">
+        <span>HARD HAT REQUIRED</span><span>PIXELS UNDER CONSTRUCTION</span><span>MIND THE CONFETTI</span>
+        <span>HARD HAT REQUIRED</span><span>PIXELS UNDER CONSTRUCTION</span><span>MIND THE CONFETTI</span>
+      </div></div>
     </div>
 
-    <footer>
-      © 2026 Crazy Build · <a href="mailto:fresnelbikouta2@gmail.com">fresnelbikouta2@gmail.com</a>
-    </footer>
-  </div>
-  <script src="assets/js/apps.js"></script>
+    <section class="section" id="apps">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Our games</span>
+          <h2 class="title">Fresh out of <span class="hl">the workshop</span></h2>
+        </div>
+        <div id="app-list">
+          <article class="app-feature">
+            <div class="phone"><img class="on" src="assets/img/sharpen-it/shot_en_1_sharpen.jpg" alt="Sharpen It!"></div>
+            <div>
+              <div class="app-head">
+                <img class="app-icon" src="assets/img/sharpen-it/icon.png" alt="">
+                <div><h3 class="app-name">Sharpen It!</h3><span class="sticker app-status">Coming soon to the App Store</span></div>
+              </div>
+              <p class="app-tagline">Slide colored pencils out of the pencil case and into the sharpener of their color.</p>
+              <div class="app-links">
+                <a class="btn white" href="sharpen-it/support/">Support</a>
+                <a class="btn white" href="sharpen-it/privacy/">Privacy</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">How we build</span>
+          <h2 class="title">Our very <span class="hl">scientific</span> method</h2>
+        </div>
+        <div class="steps">
+          <div class="block step"><span class="num">1</span><h3>A weird idea</h3><p>Usually around 2 a.m. “What if pencils were afraid of sharpeners?”</p></div>
+          <div class="block step"><span class="num">2</span><h3>We build it</h3><p>Prototype, playtest, break it, rebuild it. Repeat until it's fun.</p></div>
+          <div class="block step"><span class="num">3</span><h3>We polish it</h3><p>Every bounce, sound and sparkle tuned until it feels just right in your hand.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="danger wrap" aria-label="Big red button">
+      <div class="caution">⚠ DO NOT PRESS ⚠</div><br>
+      <button class="big-red" id="big-red" type="button"><span>DON'T<br>PRESS</span></button>
+      <p id="red-msg" aria-live="polite">Seriously. Nothing good can come of it.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <span class="kicker" style="background:var(--yellow);color:var(--ink)">Contact</span>
+      <h2 class="title">A crazy idea? <span class="hl">A bug?</span></h2>
+      <p>Write to us. A real human reads every message (and answers, usually within 2 days).</p>
+      <a class="btn mail-btn" href="mailto:fresnelbikouta2@gmail.com">✉ fresnelbikouta2@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Crazy Build</span>
+      <a href="sharpen-it/support/">Sharpen It! support</a>
+      <a href="sharpen-it/privacy/">Sharpen It! privacy</a>
+      <a href="fr/">Version française</a>
+    </div>
+  </footer>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>
