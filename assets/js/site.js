@@ -139,11 +139,13 @@
     info.appendChild(links);
     card.appendChild(info);
 
-    if (app.mascots && app.mascots.length) {
-      var m = el("div", "app-mascots");
-      app.mascots.forEach(function (src) { var i = el("img"); i.src = root + src; i.alt = ""; m.appendChild(i); });
-      card.appendChild(m);
-    }
+    (app.mascots || []).forEach(function (m) {
+      var i = el("img", "cast cast-" + (m.pos || "top"));
+      i.src = root + m.src; i.alt = ""; i.draggable = false;
+      if (m.blink) i.dataset.blink = root + m.blink;
+      card.appendChild(i);
+      setupBlink(i);
+    });
     return card;
   }
 
@@ -155,6 +157,28 @@
     c.appendChild(el("p", null, pick(app.tagline) || ""));
     return c;
   }
+
+  /* ---------- Mascots that blink (img with data-blink) ---------- */
+  function setupBlink(img) {
+    var open = img.src, shut = img.dataset.blink;
+    if (!shut || reduced) return;
+    new Image().src = shut;
+    (function loop() {
+      setTimeout(function () {
+        img.src = shut;
+        setTimeout(function () { img.src = open; loop(); }, 140);
+      }, 2200 + Math.random() * 3500);
+    })();
+  }
+  document.querySelectorAll("img[data-blink]").forEach(function (i) {
+    i.dataset.blink = new URL(i.dataset.blink, location.href).href; setupBlink(i);
+  });
+  // A friendly hop when a mascot is touched.
+  document.addEventListener("pointerdown", function (e) {
+    var c = e.target.closest && e.target.closest(".cast, .doc-mascot, .guard");
+    if (!c) return;
+    c.classList.remove("hop"); void c.offsetWidth; c.classList.add("hop");
+  });
 
   var list = document.getElementById("app-list");
   if (list) {
@@ -222,6 +246,11 @@
       if (navigator.vibrate) navigator.vibrate(40);
       if (msg) msg.textContent = T.red[Math.min(presses, T.red.length - 1)];
       if (bricko2) { bricko2.classList.add("surprised"); setTimeout(function () { bricko2.classList.remove("surprised"); }, 1200); }
+      var pop = document.querySelector(".popper");
+      if (pop) {
+        clearTimeout(pop._t); pop.classList.add("up");
+        pop._t = setTimeout(function () { pop.classList.remove("up"); }, 1600);
+      }
       presses++;
     });
   }
