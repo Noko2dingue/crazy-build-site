@@ -222,6 +222,7 @@ section { position: relative; scroll-margin-top: 80px; }
   transition: transform .4s cubic-bezier(.3, 1.6, .5, 1);
 }
 .app-feature:hover .phone { transform: rotate(2deg) scale(1.02); }
+.phone video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: var(--ink); }
 .phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease; }
 .phone img.on { opacity: 1; }
 .phone::before { content: ""; position: absolute; z-index: 2; top: 8px; left: 50%; transform: translateX(-50%); width: 32%; height: 22px; background: var(--ink); border-radius: 999px; }

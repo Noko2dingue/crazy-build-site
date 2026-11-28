@@ -46,6 +46,14 @@
         "assets/img/sharpen-it/shot_fr_5_clock.jpg",
         "assets/img/sharpen-it/shot_fr_6_scenes.jpg"
       ]
+    },
+    "video": {
+      "en": "assets/video/sharpen-it_en.mp4",
+      "fr": "assets/video/sharpen-it_fr.mp4"
+    },
+    "poster": {
+      "en": "assets/video/sharpen-it_en.jpg",
+      "fr": "assets/video/sharpen-it_fr.jpg"
     }
   },
   {

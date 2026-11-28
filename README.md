@@ -36,3 +36,9 @@ puis ouvrir http://localhost:8000
 - Copie aussi servie par GitHub Pages : https://noko2dingue.github.io/crazy-build-site/
 - Mise en ligne manuelle : `vercel --prod` depuis ce dossier.
 - Mise en ligne automatique à chaque push : à brancher dans Vercel (Project > Settings > Git > Connect Git Repository, autoriser l'app Vercel sur le dépôt `Noko2dingue/crazy-build-site`).
+
+## Vidéo du jeu dans l'iPhone
+
+`video` / `poster` dans `apps.json` (une par langue). Pour Sharpen It!, elle est tournée par le test Unity
+`WebsiteVideoTests.RecordWebsiteVideo` (images dans `Screenshots/website_video/`), puis assemblée avec le gant
+du tutoriel et encodée en MP4 (H.264, sans son, ~900 Ko).

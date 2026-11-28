@@ -95,6 +95,26 @@
     if (app.color) card.style.setProperty("--c", app.color);
 
     var shots = pick(app.screenshots) || [];
+    var video = pick(app.video);
+    if (video) {
+      var ph = el("div", "phone");
+      var v = el("video");
+      v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", "");
+      v.setAttribute("muted", ""); v.preload = "metadata";
+      if (app.poster) v.poster = root + pick(app.poster);
+      v.src = root + video;
+      v.setAttribute("aria-label", app.name);
+      if (reduced) v.controls = true; else v.autoplay = true;
+      ph.appendChild(v);
+      card.appendChild(ph);
+      // Only play while visible (saves battery on phones).
+      if (!reduced && "IntersectionObserver" in window) {
+        new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { var pr = v.play(); if (pr) pr.catch(function () {}); } else v.pause(); });
+        }, { threshold: 0.25 }).observe(v);
+      }
+      shots = [];
+    }
     if (shots.length) {
       var phone = el("div", "phone");
       shots.forEach(function (s, i) {
