@@ -96,6 +96,12 @@
 
     var shots = pick(app.screenshots) || [];
     var video = pick(app.video);
+    if (app.playable && window.CrazyPlay) {
+      var pl = el("div", "phone playable");
+      card.appendChild(pl);
+      if (CrazyPlay.mount(pl, lang)) { video = null; shots = []; }
+      else { card.removeChild(pl); }
+    }
     if (video) {
       var ph = el("div", "phone");
       var v = el("video");

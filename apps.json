@@ -3,6 +3,7 @@
     "id": "sharpen-it",
     "name": "Sharpen It!",
     "status": "soon",
+    "playable": true,
     "color": "#2E6BFF",
     "icon": "assets/img/sharpen-it/icon.png",
     "tagline": {
