@@ -2,7 +2,7 @@
   {
     "id": "sharpen-it",
     "name": "Sharpen It!",
-    "status": "soon",
+    "status": "live",
     "playable": true,
     "color": "#2E6BFF",
     "icon": "assets/img/sharpen-it/icon.png",
@@ -27,7 +27,7 @@
       ]
     },
     "platforms": "iPhone",
-    "appStore": "",
+    "appStore": "https://apps.apple.com/app/sharpen-it/id6836953695",
     "support": "sharpen-it/support/",
     "privacy": "sharpen-it/privacy/",
     "screenshots": {

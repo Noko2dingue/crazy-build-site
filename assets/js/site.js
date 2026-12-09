@@ -99,7 +99,7 @@
     if (app.playable && window.CrazyPlay) {
       var pl = el("div", "phone playable");
       card.appendChild(pl);
-      if (CrazyPlay.mount(pl, lang)) { video = null; shots = []; }
+      if (CrazyPlay.mount(pl, lang, app.appStore)) { video = null; shots = []; }
       else { card.removeChild(pl); }
     }
     if (video) {

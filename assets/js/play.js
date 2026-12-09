@@ -1,17 +1,17 @@
 // Crazy Build — a tiny playable level of Sharpen It! drawn on a canvas (no engine, no download).
 // Drag pencils into the sharpener of their color; wheeled pencils can't be grabbed:
 // push the joystick to tilt the pencil case and they roll.
-// Usage: CrazyPlay.mount(containerEl, "en" | "fr")  → returns false if the browser can't run it.
+// Usage: CrazyPlay.mount(containerEl, "en" | "fr", appStoreUrl?)  → returns false if the browser can't run it.
 (function () {
   "use strict";
 
   var TXT = {
     en: { title: "Try it!", pencils: "Pencils", hintDrag: "Slide each pencil into the sharpener of its color",
           hintWheels: "Wheels can't be grabbed: push the stick!", win: "Nicely sharpened!",
-          winSub: "The full game is coming soon.", again: "Play again", reset: "Restart" },
+          winSub: "300 levels are waiting in the full game.", store: "Get it on the App Store", again: "Play again", reset: "Restart" },
     fr: { title: "Essaie !", pencils: "Crayons", hintDrag: "Glisse chaque crayon dans le taille-crayon de sa couleur",
           hintWheels: "Les roulettes ne s'attrapent pas : pousse le manche !", win: "Bien taillé !",
-          winSub: "Le jeu complet arrive bientôt.", again: "Rejouer", reset: "Recommencer" }
+          winSub: "300 niveaux t'attendent dans le jeu complet.", store: "Télécharger sur l'App Store", again: "Rejouer", reset: "Recommencer" }
   };
 
   var COLORS = {
@@ -88,7 +88,7 @@
   function buzz(ms) { if (navigator.vibrate) try { navigator.vibrate(ms); } catch (e) {} }
 
   /* ---------- the game ---------- */
-  function mount(host, lang) {
+  function mount(host, lang, storeUrl) {
     var cv = document.createElement("canvas");
     var ctx = cv.getContext && cv.getContext("2d");
     if (!ctx) return false;
@@ -103,10 +103,13 @@
     // Win card (DOM, so text is crisp and buttons are real buttons).
     var win = document.createElement("div");
     win.className = "play-win";
-    win.innerHTML = '<div class="play-win-card"><p class="play-win-title"></p><p class="play-win-sub"></p><button type="button" class="btn green"></button></div>';
+    win.innerHTML = '<div class="play-win-card"><p class="play-win-title"></p><p class="play-win-sub"></p><div class="play-win-btns"><a class="btn green play-store" target="_blank" rel="noopener"></a><button type="button" class="btn white play-again"></button></div></div>';
     win.querySelector(".play-win-title").textContent = S.win;
     win.querySelector(".play-win-sub").textContent = S.winSub;
-    var againBtn = win.querySelector("button"); againBtn.textContent = S.again;
+    var againBtn = win.querySelector(".play-again"); againBtn.textContent = S.again;
+    var storeBtn = win.querySelector(".play-store");
+    if (storeUrl) { storeBtn.href = storeUrl; storeBtn.textContent = S.store; }
+    else { storeBtn.remove(); againBtn.className = "btn green play-again"; }
     host.appendChild(win);
 
     var W = 0, H = 0, dpr = 1, cell = 40, bx = 0, by = 0;  // board inner rect origin
