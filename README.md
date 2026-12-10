@@ -32,7 +32,7 @@ puis ouvrir http://localhost:8000
 
 ## Mise en ligne
 
-- Hébergement : Vercel (équipe `crazybuild`, projet `crazy-build-site`) → https://crazy-build-site.vercel.app
+- Hébergement : Vercel (équipe `crazybuild`, projet `crazy-build-site`) → https://crazybuild.games (www redirige vers l’apex, ancienne adresse https://crazy-build-site.vercel.app toujours active ; DNS chez Hostinger : A @ 76.76.21.21, CNAME www cname.vercel-dns.com)
 - Copie aussi servie par GitHub Pages : https://noko2dingue.github.io/crazy-build-site/
 - Mise en ligne manuelle : `vercel --prod` depuis ce dossier.
 - Mise en ligne automatique à chaque push : à brancher dans Vercel (Project > Settings > Git > Connect Git Repository, autoriser l'app Vercel sur le dépôt `Noko2dingue/crazy-build-site`).
